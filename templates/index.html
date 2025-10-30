@@ -1,0 +1,9 @@
+<!doctype html>
+<title>Upload and Process</title>
+<h1>Upload a file to process</h1>
+<form method=post enctype=multipart/form-data>
+  <input type=file name=file accept="video/*,image/*" required>
+  <br><br>
+  <input type=submit name=action value="Run Pose">
+  <input type=submit name=action value="Run YOLO">
+</form>
